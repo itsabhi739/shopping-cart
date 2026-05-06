@@ -79,6 +79,7 @@ const updateQuantity = async(id,action)=>{
                   <button className="add" onClick={() => addToCart(product._id)} disabled={product.inCart}>Add to Cart</button>
                 )}
               </div>
+              <p>{product.quantity>0?`Product Quantity left :${product.quantity}`:(<p style={{color:"red",fontWeight:800,fontSize:14}}>out of stock</p>)}</p>
             </div>
           ))}
         </div>

@@ -12,7 +12,7 @@ const reducer = (state, action) => {
                 ...state, products: state.products.map((item) => (
                     item._id === action.payload ?
                         {
-                            ...item, cartQty: item.cartQty + 1
+                            ...item, cartQty: item.cartQty + 1 , quantity:item.quantity -1
                         } : item
                 ))
             };
@@ -22,7 +22,7 @@ const reducer = (state, action) => {
                 ...state, products: state.products.map((item) => (
                     item._id === action.payload ?
                         {
-                            ...item, cartQty: item.cartQty - 1
+                            ...item, cartQty: item.cartQty - 1,quantity:item.quantity +1
                         } : item
                 ))
             };
